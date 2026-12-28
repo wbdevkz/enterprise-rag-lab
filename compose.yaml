@@ -1,0 +1,12 @@
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    ports:
+      - "127.0.0.1:55439:5432"
+    environment:
+      POSTGRES_DB: raglab
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a local password}
+    volumes:
+      - corpus:/var/lib/postgresql/data
+volumes:
+  corpus:
