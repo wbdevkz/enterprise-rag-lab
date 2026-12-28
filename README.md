@@ -1,5 +1,7 @@
 # Trace · Enterprise RAG Lab
 
+[Java 17–21 implementation](java/) · Rank local policy passages and validate evidence before returning an answer.
+
 [Open the interactive preview](https://wbdevkz.github.io/enterprise-rag-lab/) · [Download the standalone HTML](https://raw.githubusercontent.com/wbdevkz/enterprise-rag-lab/main/docs/index.html)
 
 Try **Kafka replay**, open the cited passage and remove its document. Run the same question again. The preview uses three recorded Qwen3 answers for the fictional policies and browser-only text search for new questions. Files in the preview stay in the tab. The full local service supports live inference and PDF ingestion.
